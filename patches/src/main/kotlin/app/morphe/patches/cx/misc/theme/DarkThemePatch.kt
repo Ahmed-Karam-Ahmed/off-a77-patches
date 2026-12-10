@@ -4,7 +4,6 @@
  */
 package app.morphe.patches.cx.misc.theme
 import app.morphe.patches.shared.compat.AppCompatibilities
-import app.morphe.patches.shared.compat.AppCompatibilities
 
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.extensions.InstructionExtensions.getInstruction

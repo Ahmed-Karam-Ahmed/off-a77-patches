@@ -1,3 +1,10 @@
+## [1.0.0-dev.2](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-10)
+
+### 🐛 Bug Fixes
+
+* trigger release ([1d5cb39](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/1d5cb39db156044647912c6ec69b301290c4354c))
+* trigger release ([b55dcd2](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/b55dcd294f1afa74753ebff8d12fd2e8468d62f4))
+
 ## 1.0.0-dev.1 (2026-12-10)
 
 ### ✨ New Features

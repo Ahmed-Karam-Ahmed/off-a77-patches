@@ -1,5 +1,210 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file. If you are not using semantic release, then on every release regenerate this file by running \"./gradlew generatePatchesList\" and commit patches-list.json with patches-bundle.json",
-  "version": "0.0.0",
-  "patches": []
+  "version": "1.0.0-dev.1",
+  "patches": [
+    {
+      "name": "AMOLED dark theme",
+      "description": "Adds a pure black option to the dark theme.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.cxinventor.file.explorer",
+          "name": "Cx File Explorer",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#5167F6",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.7.8",
+              "versionCodes": {
+                "ARM64_V8A": 278,
+                "ARMEABI_V7A": 278,
+                "X86_64": 278,
+                "X86": 278
+              },
+              "isExperimental": false,
+              "minSdk": 21,
+              "description": null
+            },
+            {
+              "version": "2.7.9",
+              "versionCodes": {
+                "ARM64_V8A": 279,
+                "ARMEABI_V7A": 279,
+                "X86_64": 279,
+                "X86": 279
+              },
+              "isExperimental": false,
+              "minSdk": 21,
+              "description": null
+            },
+            {
+              "version": "2.8.1",
+              "versionCodes": {
+                "ARM64_V8A": 281,
+                "ARMEABI_V7A": 281,
+                "X86_64": 281,
+                "X86": 281
+              },
+              "isExperimental": false,
+              "minSdk": 21,
+              "description": null
+            },
+            {
+              "version": "2.8.3",
+              "versionCodes": {
+                "ARM64_V8A": 2831,
+                "ARMEABI_V7A": 2831,
+                "X86_64": 2831,
+                "X86": 2831
+              },
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Dark theme",
+      "description": "Renders the app's dark theme and adds it to the settings.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.cxinventor.file.explorer",
+          "name": "Cx File Explorer",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#5167F6",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.7.8",
+              "versionCodes": {
+                "ARM64_V8A": 278,
+                "ARMEABI_V7A": 278,
+                "X86_64": 278,
+                "X86": 278
+              },
+              "isExperimental": false,
+              "minSdk": 21,
+              "description": null
+            },
+            {
+              "version": "2.7.9",
+              "versionCodes": {
+                "ARM64_V8A": 279,
+                "ARMEABI_V7A": 279,
+                "X86_64": 279,
+                "X86": 279
+              },
+              "isExperimental": false,
+              "minSdk": 21,
+              "description": null
+            },
+            {
+              "version": "2.8.1",
+              "versionCodes": {
+                "ARM64_V8A": 281,
+                "ARMEABI_V7A": 281,
+                "X86_64": 281,
+                "X86": 281
+              },
+              "isExperimental": false,
+              "minSdk": 21,
+              "description": null
+            },
+            {
+              "version": "2.8.3",
+              "versionCodes": {
+                "ARM64_V8A": 2831,
+                "ARMEABI_V7A": 2831,
+                "X86_64": 2831,
+                "X86": 2831
+              },
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium",
+      "description": "Unlocks premium and removes ads.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.cxinventor.file.explorer",
+          "name": "Cx File Explorer",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#5167F6",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.7.8",
+              "versionCodes": {
+                "ARM64_V8A": 278,
+                "ARMEABI_V7A": 278,
+                "X86_64": 278,
+                "X86": 278
+              },
+              "isExperimental": false,
+              "minSdk": 21,
+              "description": null
+            },
+            {
+              "version": "2.7.9",
+              "versionCodes": {
+                "ARM64_V8A": 279,
+                "ARMEABI_V7A": 279,
+                "X86_64": 279,
+                "X86": 279
+              },
+              "isExperimental": false,
+              "minSdk": 21,
+              "description": null
+            },
+            {
+              "version": "2.8.1",
+              "versionCodes": {
+                "ARM64_V8A": 281,
+                "ARMEABI_V7A": 281,
+                "X86_64": 281,
+                "X86": 281
+              },
+              "isExperimental": false,
+              "minSdk": 21,
+              "description": null
+            },
+            {
+              "version": "2.8.3",
+              "versionCodes": {
+                "ARM64_V8A": 2831,
+                "ARMEABI_V7A": 2831,
+                "X86_64": 2831,
+                "X86": 2831
+              },
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    }
+  ]
 }

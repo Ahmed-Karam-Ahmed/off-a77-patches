@@ -49,7 +49,7 @@ private val CHROME_COLORS = mapOf(
     "cardview_background" to "@color/dark_color_surface_container",
     "cardview_light_background" to "@color/dark_color_surface_container",
     "cx_ftp_server_content_background" to "@color/dark_color_surface",
-    "desktop2_carousel_background_color" to "@color/dark_color_surface_container_high",
+    "desktop2_carousel_background_color" to "#ff151515",
     "desktop2_actionbar_color" to "@color/dark_actionbar_color",
     "desktop2_statusbar_color" to "@color/dark_actionbar_color",
     "desktop2_tab_background_border" to "#33ffffff",

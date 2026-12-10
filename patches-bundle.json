@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-10T20:52:21",
-  "description": "## 1.0.0-dev.1 (2026-12-10)\n\n### ✨ New Features\n\n* add Cx File Explorer patches ([bb453a7](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/bb453a7747053c84b620dca2868c172b554a04bd))\n\n### 🐛 Bug Fixes\n\n* declare repositories in settings ([dc188c5](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/dc188c54133d3137c08ca01c9b596a7c15481039))\n* remove duplicate AppCompatibilities imports ([a5d0996](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/a5d0996028d730756982c408e20118c9c11489a1))",
-  "download_url": "https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/releases/download/v1.0.0-dev.1/patches-1.0.0-dev.1.mpp",
+  "created_at": "2026-12-10T21:12:56",
+  "description": "## [1.0.0-dev.2](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-10)\n\n### 🐛 Bug Fixes\n\n* trigger release ([1d5cb39](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/1d5cb39db156044647912c6ec69b301290c4354c))\n* trigger release ([b55dcd2](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/b55dcd294f1afa74753ebff8d12fd2e8468d62f4))",
+  "download_url": "https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/releases/download/v1.0.0-dev.2/patches-1.0.0-dev.2.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.1"
+  "version": "1.0.0-dev.2"
 }

@@ -1,3 +1,9 @@
+## [1.0.0-dev.4](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.3...v1.0.0-dev.4) (2026-12-10)
+
+### 🐛 Bug Fixes
+
+* darker home banner ([#151515](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/issues/151515)) ([5365466](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/5365466f12354a154ba4daa7ec43a372cc16e48e))
+
 ## [1.0.0-dev.3](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2026-12-10)
 
 ### 🐛 Bug Fixes

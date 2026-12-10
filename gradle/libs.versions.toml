@@ -1,5 +1,6 @@
 [versions]
 morphe-patcher = "2.8.2"
+morphe-patches-library = "2.3.3"
 #noinspection GradleDependency
 smali = "a68ae1212f"
 gson = "2.15.0"
@@ -8,6 +9,7 @@ gummy-bears = "0.16.0"
 
 [libraries]
 gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
+morphe-patches-library = { module = "app.morphe:morphe-patches-library", version.ref = "morphe-patches-library" }
 android-api-signature = { module = "com.toasttab.android:gummy-bears-api-26", version.ref = "gummy-bears" }
 # Gradle plugins adds the dependency during build, this declaration is here only for dependabot to provide updates.
 #noinspection UnusedVersionCatalogEntry

@@ -3,6 +3,8 @@
  * SPDX-License-Identifier: GPL-3.0-only
  */
 package app.morphe.patches.cx.misc.theme
+import app.morphe.patches.shared.compat.AppCompatibilities
+import app.morphe.patches.shared.compat.AppCompatibilities
 
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.methodCall

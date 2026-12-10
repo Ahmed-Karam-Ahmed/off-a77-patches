@@ -11,3 +11,5 @@
 -keep class !kotlin.**,!kotlinx.**,** {
     *;
 }
+
+-keep class app.hxreborn.extension.** { *; }

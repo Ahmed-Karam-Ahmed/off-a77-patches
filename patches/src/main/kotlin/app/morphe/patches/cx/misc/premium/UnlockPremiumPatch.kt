@@ -3,6 +3,8 @@
  * SPDX-License-Identifier: GPL-3.0-only
  */
 package app.morphe.patches.cx.misc.premium
+import app.morphe.patches.shared.compat.AppCompatibilities
+import app.morphe.patches.shared.compat.AppCompatibilities
 
 import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.patch
@@ -16,7 +18,7 @@ val unlockPremiumPatch = patch(
     name = "Unlock premium",
     description = "Unlocks premium and removes ads.",
 ) {
-    compatibleWith("com.cxinventor.file.explorer")
+    compatibleWith(AppCompatibilities.CX_FILE_EXPLORER)
 
     execute {
         val licenseChecks = LicenseHolderFingerprint.match().classDef.methods.filter {

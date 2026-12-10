@@ -3,6 +3,8 @@
  * SPDX-License-Identifier: GPL-3.0-only
  */
 package app.morphe.patches.cx.misc.theme
+import app.morphe.patches.shared.compat.AppCompatibilities
+import app.morphe.patches.shared.compat.AppCompatibilities
 
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructions
 import app.morphe.patcher.extensions.InstructionExtensions.getInstruction
@@ -16,7 +18,7 @@ import com.android.tools.smali.dexlib2.iface.instruction.FiveRegisterInstruction
 import com.android.tools.smali.dexlib2.iface.instruction.Instruction
 import com.android.tools.smali.dexlib2.iface.instruction.ReferenceInstruction
 import com.android.tools.smali.dexlib2.iface.reference.MethodReference
-import app.morphe.patches.cx.*
+import app.morphe.patches.shared.misc.extension.*
 
 private const val EXTENSION_CLASS = "Lapp/hxreborn/extension/cx/theme/DarkTheme;"
 private const val CONTEXT_CLASS = "Landroid/content/Context;"
@@ -47,7 +49,7 @@ val darkThemePatch = patch(
     description = "Renders the app's dark theme and adds it to the settings.",
 ) {
     dependsOn(cxDarkThemeExtensionPatch)
-    compatibleWith("com.cxinventor.file.explorer")
+    compatibleWith(AppCompatibilities.CX_FILE_EXPLORER)
 
     dependsOn(unlockPremiumPatch, darkThemeResourcesPatch)
 

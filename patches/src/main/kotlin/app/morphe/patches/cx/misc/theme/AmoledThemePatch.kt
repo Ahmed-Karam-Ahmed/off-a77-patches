@@ -11,14 +11,13 @@ import app.morphe.patcher.patch.classDefForEach
 import app.morphe.patcher.patch.document
 import app.morphe.patcher.patch.mutableClassDefBy
 import app.morphe.patcher.patch.patch
-import app.morphe.patches.shared.compat.AppCompatibilities
 import app.morphe.util.adoptChild
 import app.morphe.util.findElementByAttributeValueOrThrow
 import app.morphe.util.findMutableMethodOf
 import app.morphe.util.getNode
 import com.android.tools.smali.dexlib2.iface.ClassDef
-import app.morphe.patches.shared.misc.extension.cxAmoledDarkThemeExtensionPatch
-import app.morphe.patches.shared.misc.extension.sharedNightModeExtensionPatch
+import app.morphe.patches.cx.*
+import app.morphe.patches.cx.*
 
 private const val EXTENSION_CLASS = "Lapp/hxreborn/extension/cx/theme/AmoledTheme;"
 private const val STRING_CLASS = "Ljava/lang/String;"
@@ -89,7 +88,7 @@ val amoledThemePatch = patch(
     description = "Adds a pure black option to the dark theme.",
 ) {
     dependsOn(cxAmoledDarkThemeExtensionPatch, sharedNightModeExtensionPatch)
-    compatibleWith(AppCompatibilities.CX_FILE_EXPLORER)
+    compatibleWith("com.cxinventor.file.explorer")
 
     dependsOn(darkThemePatch, amoledThemeResourcesPatch)
 

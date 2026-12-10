@@ -7,7 +7,6 @@ package app.morphe.patches.cx.misc.premium
 import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.patch
 import app.morphe.patcher.util.returnEarly
-import app.morphe.patches.shared.compat.AppCompatibilities
 
 private const val STRING_CLASS = "Ljava/lang/String;"
 private const val LICENSE_CHECK_COUNT = 2
@@ -17,7 +16,7 @@ val unlockPremiumPatch = patch(
     name = "Unlock premium",
     description = "Unlocks premium and removes ads.",
 ) {
-    compatibleWith(AppCompatibilities.CX_FILE_EXPLORER)
+    compatibleWith("com.cxinventor.file.explorer")
 
     execute {
         val licenseChecks = LicenseHolderFingerprint.match().classDef.methods.filter {

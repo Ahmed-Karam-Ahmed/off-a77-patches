@@ -10,14 +10,13 @@ import app.morphe.patcher.patch.classDefForEach
 import app.morphe.patcher.patch.mutableClassDefBy
 import app.morphe.patcher.patch.patch
 import app.morphe.patches.cx.misc.premium.unlockPremiumPatch
-import app.morphe.patches.shared.compat.AppCompatibilities
 import app.morphe.util.findMutableMethodOf
 import com.android.tools.smali.dexlib2.Opcode
 import com.android.tools.smali.dexlib2.iface.instruction.FiveRegisterInstruction
 import com.android.tools.smali.dexlib2.iface.instruction.Instruction
 import com.android.tools.smali.dexlib2.iface.instruction.ReferenceInstruction
 import com.android.tools.smali.dexlib2.iface.reference.MethodReference
-import app.morphe.patches.shared.misc.extension.cxDarkThemeExtensionPatch
+import app.morphe.patches.cx.*
 
 private const val EXTENSION_CLASS = "Lapp/hxreborn/extension/cx/theme/DarkTheme;"
 private const val CONTEXT_CLASS = "Landroid/content/Context;"
@@ -48,7 +47,7 @@ val darkThemePatch = patch(
     description = "Renders the app's dark theme and adds it to the settings.",
 ) {
     dependsOn(cxDarkThemeExtensionPatch)
-    compatibleWith(AppCompatibilities.CX_FILE_EXPLORER)
+    compatibleWith("com.cxinventor.file.explorer")
 
     dependsOn(unlockPremiumPatch, darkThemeResourcesPatch)
 

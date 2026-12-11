@@ -1,3 +1,9 @@
+## [1.0.0-dev.5](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.4...v1.0.0-dev.5) (2026-12-11)
+
+### ✨ New Features
+
+* custom theme colors patch options ([4c68843](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/4c6884382b7d0f824ce2df4d2720cfb73e0b495d))
+
 ## [1.0.0-dev.4](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.3...v1.0.0-dev.4) (2026-12-10)
 
 ### 🐛 Bug Fixes

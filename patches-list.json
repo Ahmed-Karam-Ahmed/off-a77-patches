@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file. If you are not using semantic release, then on every release regenerate this file by running \"./gradlew generatePatchesList\" and commit patches-list.json with patches-bundle.json",
-  "version": "1.0.0-dev.4",
+  "version": "1.0.0-dev.5",
   "patches": [
     {
       "name": "AMOLED dark theme",
@@ -69,6 +69,219 @@
         }
       ],
       "options": []
+    },
+    {
+      "name": "Custom theme colors",
+      "description": "Lets you choose colors for the home banner, icons, tabs, toolbar and menus.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.cxinventor.file.explorer",
+          "name": "Cx File Explorer",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#5167F6",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "2.7.8",
+              "versionCodes": {
+                "ARM64_V8A": 278,
+                "ARMEABI_V7A": 278,
+                "X86_64": 278,
+                "X86": 278
+              },
+              "isExperimental": false,
+              "minSdk": 21,
+              "description": null
+            },
+            {
+              "version": "2.7.9",
+              "versionCodes": {
+                "ARM64_V8A": 279,
+                "ARMEABI_V7A": 279,
+                "X86_64": 279,
+                "X86": 279
+              },
+              "isExperimental": false,
+              "minSdk": 21,
+              "description": null
+            },
+            {
+              "version": "2.8.1",
+              "versionCodes": {
+                "ARM64_V8A": 281,
+                "ARMEABI_V7A": 281,
+                "X86_64": 281,
+                "X86": 281
+              },
+              "isExperimental": false,
+              "minSdk": 21,
+              "description": null
+            },
+            {
+              "version": "2.8.3",
+              "versionCodes": {
+                "ARM64_V8A": 2831,
+                "ARMEABI_V7A": 2831,
+                "X86_64": 2831,
+                "X86": 2831
+              },
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "accentColor",
+          "title": "Accent color",
+          "description": "Buttons, progress, default tab underline. Hex color like #1565C0 (or #AARRGGBB). Leave empty to keep the default.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": null,
+          "values": null
+        },
+        {
+          "key": "bannerColor",
+          "title": "Home banner color",
+          "description": "Top area of the Local tab, with its toolbar and status bar. Hex color like #1565C0 (or #AARRGGBB). Leave empty to keep the default.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": null,
+          "values": null
+        },
+        {
+          "key": "bannerTextColor",
+          "title": "Home banner text color",
+          "description": "Hex color like #1565C0 (or #AARRGGBB). Leave empty to keep the default.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": null,
+          "values": null
+        },
+        {
+          "key": "mainStorageColor",
+          "title": "Main storage icon color",
+          "description": "Hex color like #1565C0 (or #AARRGGBB). Leave empty to keep the default.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": null,
+          "values": null
+        },
+        {
+          "key": "downloadsColor",
+          "title": "Downloads icon color",
+          "description": "Hex color like #1565C0 (or #AARRGGBB). Leave empty to keep the default.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": null,
+          "values": null
+        },
+        {
+          "key": "appsColor",
+          "title": "Apps icon color",
+          "description": "Hex color like #1565C0 (or #AARRGGBB). Leave empty to keep the default.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": null,
+          "values": null
+        },
+        {
+          "key": "recycleBinColor",
+          "title": "Recycle bin icon color",
+          "description": "Hex color like #1565C0 (or #AARRGGBB). Leave empty to keep the default.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": null,
+          "values": null
+        },
+        {
+          "key": "homeIconBackground",
+          "title": "Home icon card background",
+          "description": "Hex color like #1565C0 (or #AARRGGBB). Leave empty to keep the default.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": null,
+          "values": null
+        },
+        {
+          "key": "tabTextColor",
+          "title": "Tab text color (not selected)",
+          "description": "Local / Library / Network. Hex color like #1565C0 (or #AARRGGBB). Leave empty to keep the default.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": null,
+          "values": null
+        },
+        {
+          "key": "tabSelectedColor",
+          "title": "Selected tab text and underline color",
+          "description": "Hex color like #1565C0 (or #AARRGGBB). Leave empty to keep the default.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": null,
+          "values": null
+        },
+        {
+          "key": "toolbarColor",
+          "title": "Toolbar color",
+          "description": "Also colors the status bar. Hex color like #1565C0 (or #AARRGGBB). Leave empty to keep the default.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": null,
+          "values": null
+        },
+        {
+          "key": "toolbarIconColor",
+          "title": "Toolbar icon and text color",
+          "description": "Hex color like #1565C0 (or #AARRGGBB). Leave empty to keep the default.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": null,
+          "values": null
+        },
+        {
+          "key": "menuBackground",
+          "title": "Menu background color",
+          "description": "Popup menus. Hex color like #1565C0 (or #AARRGGBB). Leave empty to keep the default.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": null,
+          "values": null
+        },
+        {
+          "key": "backgroundColor",
+          "title": "App background color",
+          "description": "Hex color like #1565C0 (or #AARRGGBB). Leave empty to keep the default.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": null,
+          "values": null
+        },
+        {
+          "key": "textColor",
+          "title": "Main text color",
+          "description": "Hex color like #1565C0 (or #AARRGGBB). Leave empty to keep the default.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": null,
+          "values": null
+        },
+        {
+          "key": "secondaryTextColor",
+          "title": "Secondary text color",
+          "description": "Hex color like #1565C0 (or #AARRGGBB). Leave empty to keep the default.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": null,
+          "values": null
+        }
+      ]
     },
     {
       "name": "Dark theme",

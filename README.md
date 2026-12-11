@@ -19,11 +19,11 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.0.0-dev.4](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/releases/tag/v1.0.0-dev.4)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**3 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.0.0-dev.5](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/releases/tag/v1.0.0-dev.5)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**4 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**Cx File Explorer**](PATCHES.md#cx-file-explorer-comcxinventorfileexplorer) | 3 | `2.7.8`, `2.7.9`, `2.8.1`, `2.8.3` | [`com.cxinventor.file.explorer`](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer) |
+| 1 | [**Cx File Explorer**](PATCHES.md#cx-file-explorer-comcxinventorfileexplorer) | 4 | `2.7.8`, `2.7.9`, `2.8.1`, `2.8.3` | [`com.cxinventor.file.explorer`](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer) |
 <!-- PATCHES_END -->
 
 ### 🛠️ Building locally

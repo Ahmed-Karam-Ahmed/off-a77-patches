@@ -166,7 +166,7 @@ val customThemeColorsPatch = patch(
         if (colors.isEmpty()) return@execute
 
         // Same colors in light and dark, so the choice works in both modes.
-        listOf("res/values/colors.xml", "res/values-night/colors.xml").forEach { path ->
+        listOf("res/values-night/colors.xml").forEach { path ->
             document(path).use { document ->
                 val resources = document.getNode("resources")
 

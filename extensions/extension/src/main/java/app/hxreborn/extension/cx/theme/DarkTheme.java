@@ -54,9 +54,9 @@ public final class DarkTheme {
         int mode;
 
         try {
-            String value = preferences.getString(THEME_PREFERENCE_KEY, DEFAULT_MODE);
+            Object stored = preferences.getAll().get(THEME_PREFERENCE_KEY);
 
-            mode = Integer.parseInt(value);
+            mode = Integer.parseInt(stored == null ? DEFAULT_MODE : String.valueOf(stored));
         } catch (RuntimeException ex) {
             return MODE_NIGHT_NO;
         }

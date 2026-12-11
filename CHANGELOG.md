@@ -1,3 +1,11 @@
+## [1.0.0-dev.6](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.5...v1.0.0-dev.6) (2026-12-11)
+
+### 🐛 Bug Fixes
+
+* read saved theme by any type, custom colors dark only ([7e2bf98](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/7e2bf98148eb86866b660e087848208110fbc0c9))
+* rename patch bundle to off-a77 ([db74259](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/db742595b0bdc926fc8beebb76559d2d9e23fcf3))
+* retry release ([b07429a](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/b07429a4285241d7cab993a40e9d2641936d9d80))
+
 ## [1.0.0-dev.5](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.4...v1.0.0-dev.5) (2026-12-11)
 
 ### ✨ New Features

@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-12T19:10:35",
-  "description": "## [1.0.0-dev.7](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.6...v1.0.0-dev.7) (2026-12-12)\n\n### ✨ New Features\n\n* Add 1.1.1.1 patches to skip disable popup and hide WARP+ banner ([8c7a1cb](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/8c7a1cb246c419e95af2e6812510cb5ca479e91b))",
-  "download_url": "https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/releases/download/v1.0.0-dev.7/patches-1.0.0-dev.7.mpp",
+  "created_at": "2026-12-12T20:11:46",
+  "description": "## [1.0.0-dev.8](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.7...v1.0.0-dev.8) (2026-12-12)\n\n### 🐛 Bug Fixes\n\n* **cloudflare:** use verified fingerprints for 1.1.1.1 6.38.12 ([49d2e18](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/49d2e18e0a892916f819aa2a88d8b7caa0c9d694))",
+  "download_url": "https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/releases/download/v1.0.0-dev.8/patches-1.0.0-dev.8.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.7"
+  "version": "1.0.0-dev.8"
 }

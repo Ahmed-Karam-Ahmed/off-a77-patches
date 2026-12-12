@@ -1,3 +1,9 @@
+## [1.0.0-dev.9](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.8...v1.0.0-dev.9) (2026-12-12)
+
+### ✨ New Features
+
+* **cloudflare:** center main screen content after hiding WARP+ drawer ([87c83b2](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/87c83b250b72f7311def4eb29a7dfb9bb2c5563a))
+
 ## [1.0.0-dev.8](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.7...v1.0.0-dev.8) (2026-12-12)
 
 ### 🐛 Bug Fixes

@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.8** (`dev`) · **6 patches** across **2 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.9** (`dev`) · **6 patches** across **2 apps** · back to [README](README.md)
 
 ---
 
@@ -11,7 +11,7 @@
 | Patch | Details |
 |---|---|
 | **Always disable until turned back on** | Skips the "How long would you like to disable 1.1.1.1 for?" popup and disables 1.1.1.1 until you turn it back on. |
-| **Hide WARP+ upgrade promotion** | Removes the WARP+ upsell drawer that opens when the 1.1.1.1 logo is tapped. |
+| **Hide WARP+ upgrade promotion** | Removes the WARP+ upsell drawer that opens when the 1.1.1.1 logo is tapped, and centers the main screen content in the space it leaves empty. |
 
 ---
 

@@ -1,3 +1,9 @@
+## [1.0.0-dev.8](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.7...v1.0.0-dev.8) (2026-12-12)
+
+### 🐛 Bug Fixes
+
+* **cloudflare:** use verified fingerprints for 1.1.1.1 6.38.12 ([49d2e18](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/49d2e18e0a892916f819aa2a88d8b7caa0c9d694))
+
 ## [1.0.0-dev.7](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.6...v1.0.0-dev.7) (2026-12-12)
 
 ### ✨ New Features

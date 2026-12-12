@@ -1,3 +1,9 @@
+## [1.0.0-dev.11](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.10...v1.0.0-dev.11) (2026-12-12)
+
+### 🐛 Bug Fixes
+
+* **cloudflare:** anchor pill below centered block on tall screens ([b0bc326](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/b0bc3269176846aacf38d337f4e1c49bde086c9c))
+
 ## [1.0.0-dev.10](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.9...v1.0.0-dev.10) (2026-12-12)
 
 ### ✨ New Features

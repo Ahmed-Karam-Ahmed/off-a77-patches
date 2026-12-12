@@ -1,3 +1,9 @@
+## [1.0.0-dev.10](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.9...v1.0.0-dev.10) (2026-12-12)
+
+### ✨ New Features
+
+* **cloudflare:** center tall-screen main content with pill attached ([32e8453](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/32e8453e473a5c753e82a92cce7054ac1ea1b71e))
+
 ## [1.0.0-dev.9](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.8...v1.0.0-dev.9) (2026-12-12)
 
 ### ✨ New Features

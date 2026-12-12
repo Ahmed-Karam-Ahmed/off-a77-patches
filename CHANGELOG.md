@@ -1,3 +1,9 @@
+## [1.0.0-dev.7](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.6...v1.0.0-dev.7) (2026-12-12)
+
+### ✨ New Features
+
+* Add 1.1.1.1 patches to skip disable popup and hide WARP+ banner ([8c7a1cb](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/8c7a1cb246c419e95af2e6812510cb5ca479e91b))
+
 ## [1.0.0-dev.6](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.5...v1.0.0-dev.6) (2026-12-11)
 
 ### 🐛 Bug Fixes

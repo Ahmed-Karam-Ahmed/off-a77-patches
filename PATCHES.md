@@ -1,6 +1,17 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0-dev.6** (`dev`) · **4 patches** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0-dev.7** (`dev`) · **6 patches** across **2 apps** · back to [README](README.md)
+
+---
+
+## 1.1.1.1 + WARP (com.cloudflare.onedotonedotonedotone)
+
+**Supported versions:** `6.38.12`
+
+| Patch | Details |
+|---|---|
+| **Always disable until turned back on** | Skips the "For how long do you want to disable 1.1.1.1?" popup and disables indefinitely instead. |
+| **Hide WARP+ upgrade banner** | Hides the WARP+ upgrade banner at the bottom of the main screen. |
 
 ---
 

@@ -1,3 +1,9 @@
+## [1.0.0-dev.12](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.11...v1.0.0-dev.12) (2026-12-12)
+
+### 🐛 Bug Fixes
+
+* trigger release for bundle rename ([cf852c4](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/cf852c429d83e61d0b5fc0159f4b3b5a6f7646e8))
+
 ## [1.0.0-dev.11](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.10...v1.0.0-dev.11) (2026-12-12)
 
 ### 🐛 Bug Fixes

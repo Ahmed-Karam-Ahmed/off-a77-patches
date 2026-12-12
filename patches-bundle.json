@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-11T10:51:48",
-  "description": "## [1.0.0-dev.6](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.5...v1.0.0-dev.6) (2026-12-11)\n\n### 🐛 Bug Fixes\n\n* read saved theme by any type, custom colors dark only ([7e2bf98](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/7e2bf98148eb86866b660e087848208110fbc0c9))\n* rename patch bundle to off-a77 ([db74259](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/db742595b0bdc926fc8beebb76559d2d9e23fcf3))\n* retry release ([b07429a](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/b07429a4285241d7cab993a40e9d2641936d9d80))",
-  "download_url": "https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/releases/download/v1.0.0-dev.6/patches-1.0.0-dev.6.mpp",
+  "created_at": "2026-12-12T19:10:35",
+  "description": "## [1.0.0-dev.7](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.6...v1.0.0-dev.7) (2026-12-12)\n\n### ✨ New Features\n\n* Add 1.1.1.1 patches to skip disable popup and hide WARP+ banner ([8c7a1cb](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/8c7a1cb246c419e95af2e6812510cb5ca479e91b))",
+  "download_url": "https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/releases/download/v1.0.0-dev.7/patches-1.0.0-dev.7.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-dev.6"
+  "version": "1.0.0-dev.7"
 }

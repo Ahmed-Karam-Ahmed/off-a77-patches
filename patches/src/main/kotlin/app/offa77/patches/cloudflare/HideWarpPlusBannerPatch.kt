@@ -43,7 +43,7 @@ val hideWarpPlusBannerPatch = patch(
 
         // Tall portrait screens (h800dp-v13) use a separate ConstraintLayout
         // variant. Vertically center the inner block and attach the bottom pill
-        // container directly below the status TextView instead of bottom-anchoring it.
+        // container directly below that block instead of bottom-anchoring it.
         resourceXml(TALL_MAIN_CONTROL_LAYOUT).use { layout ->
             val topLevelBlocks = layout.root.children.filter { it.tag == "LinearLayout" }
 
@@ -55,16 +55,22 @@ val hideWarpPlusBannerPatch = patch(
                 block != mainBlock && block.elements("Button").any()
             } ?: throw PatchException("Could not find the tall-layout pill container")
 
+            // ConstraintLayout can only target its direct children, and the inner
+            // block has no id of its own. Give it one so the pill can anchor to it;
+            // anchoring to a nested TextView id was ignored and left the pill at top.
+            mainBlock.setAttribute("android:id", "@+id/offa77MainControlBlock")
+
             // Keep the existing top constraint and add the bottom one; for a
             // wrap-height view, ConstraintLayout then centers it vertically.
             mainBlock.setAttribute("app:layout_constraintBottom_toBottomOf", "parent")
 
-            // Attach the pill directly below the connection description and
-            // drop the bottom-anchored spacer that previously pushed it down.
+            // Attach the pill directly below the centered block, nudged up a few
+            // millimetres into the block's bottom margin, and drop the spacer that
+            // previously pushed it toward the bottom of the screen.
             pillContainer.removeAttribute("app:layout_constraintBottom_toBottomOf")
             pillContainer.setAttribute("android:layout_height", "wrap_content")
-            pillContainer.setAttribute("app:layout_constraintTop_toBottomOf", "@id/connectionDescTv")
-            pillContainer.setAttribute("android:layout_marginTop", "16dp")
+            pillContainer.setAttribute("app:layout_constraintTop_toBottomOf", "@id/offa77MainControlBlock")
+            pillContainer.setAttribute("android:layout_marginTop", "-8dp")
             pillContainer.children.firstOrNull { it.tag == "Space" }?.remove()
         }
     }

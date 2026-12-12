@@ -14,7 +14,7 @@ group = "app.offa77"
 
 patches {
     about {
-        name = "off-a77"
+        name = "off-a77 patches"
         description = "Cx File Explorer and 1.1.1.1 patches"
         source = "git@github.com:Ahmed-Karam-Ahmed/off-a77-patches.git"
         author = "Ahmed-Karam-Ahmed"

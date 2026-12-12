@@ -1,12 +1,14 @@
 package app.offa77.patches.cloudflare
 
 import app.morphe.patcher.extensions.InstructionExtensions.replaceInstruction
+import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.patch
 import app.morphe.patcher.patch.resourceXml
 import app.offa77.patches.shared.Constants.COMPATIBILITY_1111
 import com.android.tools.smali.dexlib2.iface.instruction.FiveRegisterInstruction
 
 private const val MAIN_CONTROL_LAYOUT = "res/layout/fragment_main_control.xml"
+private const val TALL_MAIN_CONTROL_LAYOUT = "res/layout-h800dp-v13/fragment_main_control.xml"
 
 @Suppress("unused")
 val hideWarpPlusBannerPatch = patch(
@@ -37,6 +39,33 @@ val hideWarpPlusBannerPatch = patch(
         resourceXml(MAIN_CONTROL_LAYOUT).use { layout ->
             layout.root.setAttribute("android:layout_height", "match_parent")
             layout.root.setAttribute("android:gravity", "center")
+        }
+
+        // Tall portrait screens (h800dp-v13) use a separate ConstraintLayout
+        // variant. Vertically center the inner block and attach the bottom pill
+        // container directly below the status TextView instead of bottom-anchoring it.
+        resourceXml(TALL_MAIN_CONTROL_LAYOUT).use { layout ->
+            val topLevelBlocks = layout.root.children.filter { it.tag == "LinearLayout" }
+
+            val mainBlock = topLevelBlocks.firstOrNull { block ->
+                block.elements().any { it.tag.endsWith("CometSwitch") }
+            } ?: throw PatchException("Could not find the tall-layout main block")
+
+            val pillContainer = topLevelBlocks.firstOrNull { block ->
+                block != mainBlock && block.elements("Button").any()
+            } ?: throw PatchException("Could not find the tall-layout pill container")
+
+            // Keep the existing top constraint and add the bottom one; for a
+            // wrap-height view, ConstraintLayout then centers it vertically.
+            mainBlock.setAttribute("app:layout_constraintBottom_toBottomOf", "parent")
+
+            // Attach the pill directly below the connection description and
+            // drop the bottom-anchored spacer that previously pushed it down.
+            pillContainer.removeAttribute("app:layout_constraintBottom_toBottomOf")
+            pillContainer.setAttribute("android:layout_height", "wrap_content")
+            pillContainer.setAttribute("app:layout_constraintTop_toBottomOf", "@id/connectionDescTv")
+            pillContainer.setAttribute("android:layout_marginTop", "16dp")
+            pillContainer.children.firstOrNull { it.tag == "Space" }?.remove()
         }
     }
 }

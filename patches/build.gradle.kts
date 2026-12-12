@@ -10,17 +10,16 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group = "app.offa77"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
         name = "off-a77"
-        description = "Cx File Explorer patches"
+        description = "Cx File Explorer and 1.1.1.1 patches"
         source = "git@github.com:Ahmed-Karam-Ahmed/off-a77-patches.git"
-        author = "Ahmed"
-        contact = "na"
-        website = "na"
+        author = "Ahmed-Karam-Ahmed"
+        contact = "https://github.com/Ahmed-Karam-Ahmed"
+        website = "https://github.com/Ahmed-Karam-Ahmed/off-a77-patches"
         license = "GPLv3"
     }
 }

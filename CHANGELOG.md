@@ -1,3 +1,9 @@
+## [1.0.0-dev.13](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.12...v1.0.0-dev.13) (2026-12-13)
+
+### 🐛 Bug Fixes
+
+* read saved theme by any type, custom colors dark only ([07be4d6](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/07be4d6da504366dc1896c4e25293e3696755c86))
+
 ## [1.0.0-dev.12](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.11...v1.0.0-dev.12) (2026-12-12)
 
 ### 🐛 Bug Fixes

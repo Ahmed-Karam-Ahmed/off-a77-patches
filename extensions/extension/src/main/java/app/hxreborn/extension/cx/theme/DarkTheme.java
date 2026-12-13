@@ -20,6 +20,7 @@
  */
 package app.hxreborn.extension.cx.theme;
 
+import android.app.Activity;
 import android.content.Context;
 import android.content.SharedPreferences;
 
@@ -62,6 +63,10 @@ public final class DarkTheme {
         }
 
         return (isThemeMode(mode)) ? mode : MODE_NIGHT_NO;
+    }
+
+    public static void applyNightMode(Activity activity) {
+        // body is added by the Dark theme patch
     }
 
     private static boolean isThemeMode(int mode) {

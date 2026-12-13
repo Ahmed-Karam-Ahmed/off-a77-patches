@@ -1,3 +1,9 @@
+## [1.0.0-dev.14](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.13...v1.0.0-dev.14) (2026-12-13)
+
+### 🐛 Bug Fixes
+
+* apply saved dark theme at app start ([3c0cec6](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/commit/3c0cec6a7399a1263a96489dcb2115f518fbb2af))
+
 ## [1.0.0-dev.13](https://github.com/Ahmed-Karam-Ahmed/off-a77-patches/compare/v1.0.0-dev.12...v1.0.0-dev.13) (2026-12-13)
 
 ### 🐛 Bug Fixes
